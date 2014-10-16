@@ -1,4 +1,5 @@
-=== Proposal for description of data formats/types ===
+Proposal for description of data formats/types
+===========================================
 
 A format can be described uniquely with a triplet format-type-level.
 
@@ -7,9 +8,6 @@ A format can be described uniquely with a triplet format-type-level.
 
 
 examples:
-
-{{{
-#!rst
 
 +-----------+--------------+-------------------------+--------------------------------+
 |  Format   |   Type       |   Level                 |    Notes                       |
@@ -44,11 +42,10 @@ examples:
 |Raster     |PNG, JPG, ... |3                        |Raster image files              | 
 +-----------+--------------+-------------------------+--------------------------------+
 
-}}}
-
 So when publishing we should advertise the data as something like EOS/HDF4/1B.
 
-==== Current ZMQ topics at DMI ====
+Current ZMQ topics at DMI
+=======================
 
 ZMQ topics for Pytroll messages:
  * For errors and warnings: '''`/alarm`'''
@@ -58,7 +55,8 @@ ZMQ topics for Pytroll messages:
    e.g '''`/status/sat/polar/smb/level0`''', including a json object with e.g a level0 status field.
  * For general information: '''`/info`'''
 
-==== Current ZMQ topics at SMHI ====
+Current ZMQ topics at SMHI
+========================
 
 ZMQ topics for Pytroll messages:
 '''`/<format>/<level>/`'''
