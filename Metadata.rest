@@ -3,7 +3,7 @@ Proposal for description of data formats/types
 
 A format can be described uniquely with a triplet format-type-level.
 
- - '''format''' is the name of the format or set of conventions used to record the data in the file. Examples: HRPT, CHRPT, AHRPT, PDS
+ - `format` is the name of the format or set of conventions used to record the data in the file. Examples: HRPT, CHRPT, AHRPT, PDS
  - '''type''' is the type of the file where the data is recorded. Examples: binary, HDF4, HDF5, NetCDF
 
 
