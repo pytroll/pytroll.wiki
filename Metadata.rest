@@ -78,14 +78,13 @@ More Metadata
 
 * "nominal_time" (datetime): nominal time of observation.
 
-(at least one of them is needed to identify the dataset)
+(at least one of the times is needed to identify the dataset)
 
 * "uri" (string): location of the dataset
 
 * "level" (string): level of the dataset, eg "1b", "0"
 
-* "format" & "type" (strings): as described here:
-https://github.com/mraspaud/pytroll/wiki/Metadata
+* "format" & "type" (strings): as described above
 
 * "uid" (string): unique id for the file enclosing the dataset. Could be the md5sum of the file
 
@@ -94,6 +93,7 @@ https://github.com/mraspaud/pytroll/wiki/Metadata
 * "product_name" (string, optional): name of the product, eg "overview", "cloudtype"...
 
 * "area" (dict, optional): description of the area covered by the dataset, contains the following:
+
   * "name" (string): free string describing the area
   * "id" (string): id, more rigid (no white spaces for example)
   * "proj4" (string): the proj4 string
