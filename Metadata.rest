@@ -60,3 +60,42 @@ Current ZMQ topics at SMHI
 
 ZMQ topics for Pytroll messages:
 '''`/<format>/<level>/`'''
+
+More Metadata
+============
+* "platform" (string): the full name of the satellite, eg: "noaa 19", "metop-a", "suomi npp". Try to stick to post-commissioning names.
+(I propose we drop the separate satellite and number identifiers, as they were artificially introduced to please mpop actually)
+
+* "instrument" (string, or list of strings): instrument(s) that contribute to the dataset.
+
+* "orbit_number" (int): the orbit number, tle style
+
+* "orbit_direction" (string): "ascending" or "descending"
+
+* "start_time" (datetime): start of observation time
+
+* "end_time" (datetime): end of observation time
+
+* "nominal_time" (datetime): nominal time of observation.
+
+(at least one of them is needed to identify the dataset)
+
+* "uri" (string): location of the dataset
+
+* "level" (string): level of the dataset, eg "1b", "0"
+
+* "format" & "type" (strings): as described here:
+https://github.com/mraspaud/pytroll/wiki/Metadata
+
+* "uid" (string): unique id for the file enclosing the dataset. Could be the md5sum of the file
+
+* "description" (string, optional): description of the dataset
+
+* "product_name" (string, optional): name of the product, eg "overview", "cloudtype"...
+
+* "area" (dict, optional): description of the area covered by the dataset, contains the following:
+  * "name" (string): free string describing the area
+  * "id" (string): id, more rigid (no white spaces for example)
+  * "proj4" (string): the proj4 string
+  * "area_extent" (list of 4 floats): the area extent of the area, in projection coordinates
+  * "shape" (list of 2 ints): the size in pixels of the area.
