@@ -68,9 +68,9 @@ More Metadata
 
 * "instrument" (string, or list of strings): instrument(s) that contribute to the dataset.
 
-* "orbit_number" (int): the orbit number, tle style
+* "orbit_number" (int, only for polar orbiters): the orbit number, tle style
 
-* "orbit_direction" (string): "ascending" or "descending"
+* "orbit_direction" (string, optional): "ascending" or "descending"
 
 * "start_time" (datetime): start of observation time
 
