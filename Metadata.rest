@@ -63,10 +63,10 @@ ZMQ topics for Pytroll messages:
 
 More Metadata
 ============
-* "platform" (string): the full name of the satellite, eg: "noaa 19", "metop-a", "suomi npp". Try to stick to post-commissioning names.
+* "platform_name" (string): the full name of the satellite, eg: "noaa 19", "metop-a", "suomi npp". Try to stick to post-commissioning names.
 (I propose we drop the separate satellite and number identifiers, as they were artificially introduced to please mpop actually)
 
-* "instrument" (string, or list of strings): instrument(s) that contribute to the dataset.
+* "sensor" (string, or list of strings): instrument(s) that contribute to the dataset.
 
 * "orbit_number" (int, only for polar orbiters): the orbit number, tle style
 
