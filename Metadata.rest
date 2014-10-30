@@ -99,3 +99,15 @@ More Metadata
   * "proj4" (string): the proj4 string
   * "area_extent" (list of 4 floats): the area extent of the area, in projection coordinates
   * "shape" (list of 2 ints): the size in pixels of the area.
+
+Satellite Names
+==============
+NOAA-15
+NOAA-18
+NOAA-19
+Metop-A
+Metop-B
+Suomi-NPP
+EOS-Terra
+EOS-Aqua
+FY-3A
