@@ -105,12 +105,12 @@ Satellite Names
 
 Following satellite identifiers on `oscar <http://www.wmo-sat.info/oscar/>`_
 
-NOAA-15
-NOAA-18
-NOAA-19
-Metop-A
-Metop-B
-Suomi-NPP
-EOS-Terra
-EOS-Aqua
-FY-3A
+- NOAA-15
+- NOAA-18
+- NOAA-19
+- Metop-A
+- Metop-B
+- Suomi-NPP
+- EOS-Terra
+- EOS-Aqua
+- FY-3A
