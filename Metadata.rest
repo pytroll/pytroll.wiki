@@ -102,6 +102,9 @@ More Metadata
 
 Satellite Names
 ==============
+
+Following satellite identifiers on `oscar http://www.wmo-sat.info/oscar/`_
+
 NOAA-15
 NOAA-18
 NOAA-19
