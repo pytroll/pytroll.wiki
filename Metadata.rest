@@ -82,7 +82,7 @@ More Metadata
 
 * "uri" (string): location of the dataset
 
-* "level" (string): level of the dataset, eg "1b", "0"
+* "data_processing_level" (string): level of the dataset, eg "1b", "0" (see `here <http://www.wmo.int/pages/prog/sat/dataandproducts_en.php>`_)
 
 * "format" & "type" (strings): as described above
 
