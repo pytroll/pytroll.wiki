@@ -66,6 +66,8 @@ More Metadata
 * "platform_name" (string): the name of the satellite, eg: "NOAA-19", "Metop-A", "Suomi-NPP". Try to stick to post-commissioning names.
 (I propose we drop the separate satellite and number identifiers, as they were artificially introduced to please mpop actually)
 
+* "platform_id" (string): the international designator of the satellite, eq: "2009-005A", "2006-044A", "2011-061A"
+
 * "sensor" (string, or list of strings): instrument(s) that contribute to the dataset.
 
 * "orbit_number" (int, only for polar orbiters): the orbit number, tle style
