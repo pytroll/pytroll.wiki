@@ -116,3 +116,15 @@ Following satellite names on `oscar <http://www.wmo-sat.info/oscar/>`_
 - EOS-Terra
 - EOS-Aqua
 - FY-3A
+
+Sensor Names
+===========
+
+Following sensor names on `oscar <http://www.wmo-sat.info/oscar/>`_
+
+- amsu-a, amsu-b
+- mhs
+- hirs/3, hirs/4
+- avhrr/3
+- modis
+...
