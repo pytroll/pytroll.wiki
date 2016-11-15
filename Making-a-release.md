@@ -1,15 +1,15 @@
-prerequisites: pip install bumpversion gitchangelog
+prerequisites: `pip install bumpversion gitchangelog`
 
 0. pull from repo
 1. checkout master
-2. create a branch from there: ﻿⁠⁠⁠⁠git checkout -b release-vnew.version.number﻿⁠⁠⁠⁠
+2. create a branch from there: ﻿⁠⁠⁠⁠`git checkout -b release-vnew.version.number﻿⁠⁠⁠⁠`
 3. merge develop into it
 4. run release.sh with either ﻿⁠⁠⁠⁠patch﻿⁠⁠⁠⁠, ﻿⁠⁠⁠⁠minor﻿⁠⁠⁠⁠ or ﻿⁠⁠⁠⁠major﻿⁠⁠⁠⁠ (see semver.org for the definition of those)
-5. run gitk --all to see that all went well (tag number should be the new version, changelog.rst should be up to date)
+5. run `gitk --all` to see that all went well (tag number should be the new version, changelog.rst should be up to date)
 6. merge back to master and develop
 7. remove release-vnew.version.number⁠⁠⁠⁠ branch
-8. push changes to github ﻿⁠⁠⁠⁠git push --follow-tags
-9. push to pypi ﻿⁠⁠⁠⁠python setup.py sdist upload -r pypi﻿⁠⁠⁠⁠
+8. push changes to github `﻿⁠⁠⁠⁠git push --follow-tags`
+9. push to pypi `﻿⁠⁠⁠⁠python setup.py sdist upload -r pypi﻿⁠⁠⁠⁠`
 
 the release.sh script:
 
