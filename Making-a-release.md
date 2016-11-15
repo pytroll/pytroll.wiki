@@ -1,5 +1,7 @@
 prerequisites: `pip install bumpversion gitchangelog`
 
+NB! You do not need _mercurial_. _bumpversion_ is supposed to function without it. If it still doesn't work it might be that you PATH variable is screwed up. Check that all elements of your PATH are readable!
+
 0. pull from repo
 1. checkout master
 2. create a branch from there: ﻿⁠⁠⁠⁠`git checkout -b release-vnew.version.number﻿⁠⁠⁠⁠`
