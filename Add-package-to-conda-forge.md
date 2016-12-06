@@ -11,22 +11,22 @@ These instructions assume you already have conda installed on your system.
 1. Fork the `conda-forge/X-feedstock` repository on github.
 2. Clone **your** fork:
 
-    git clone <git url>
-    cd pyresample-feedstock
+        git clone <git url>
+        cd pyresample-feedstock
 
 3. Add the conda-forge as an upstream remote:
 
-    git remote add upstream <git url for conda-forge repository>
+        git remote add upstream <git url for conda-forge repository>
 
 4. Pull and merge any new conda-forge changes:
 
-    git fetch upstream
-    git rebase upstream/master
+        git fetch upstream
+        git rebase upstream/master
 
 5. Install `conda-smithy` if not already installed and update it:
 
-    conda install -c conda-forge conda-smithy
-    conda update -c conda-smithy conda-smithy
+        conda install -c conda-forge conda-smithy
+        conda update -c conda-smithy conda-smithy
 
 6. Run `conda smithy rerender`. This rebuilds any scripts/configs that conda-forge's build system uses.
 7. Commit changes based on smithy output
