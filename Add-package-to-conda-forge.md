@@ -1,6 +1,3 @@
-Add package to conda-forge
-==========================
-
 Some users prefer to use conda as their primary python environment and package manager. The easiest way for the PyTroll group to get packages to users is either via a custom channel (see conda documenation) or getting it added to the `conda-forge` channel. Conda forge (https://conda-forge.github.io/) is a community led collection of conda recipes and build infrastructure. Most importantly they have a large audience and the packages are served by them. If your package is not on conda-forge yet you can follow their contribution documentation here: https://conda-forge.github.io/#contribute. If it is already included (like pyresample) then there are a few common instructions for updating the package version.
 
 Updating a conda-forge package
