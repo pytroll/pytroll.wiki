@@ -9,7 +9,7 @@ NB! You do not need `mercurial`. `bumpversion` is supposed to function without i
 4. run release.sh with either ﻿⁠⁠⁠⁠patch﻿⁠⁠⁠⁠, ﻿⁠⁠⁠⁠minor﻿⁠⁠⁠⁠ or ﻿⁠⁠⁠⁠major﻿⁠⁠⁠⁠ (see [semver.org](http://semver.org/) for the definition of those)
 5. run `gitk --all` to see that all went well (tag number should be the new version, changelog.rst should be up to date)
 6. merge back to master and develop
-7. remove release-vnew.version.number⁠⁠⁠⁠ branch
+7. remove release-vnew.version.number⁠⁠⁠⁠ branch `git branch -d release-vnew.version.number⁠⁠⁠⁠`
 8. push changes to github `﻿⁠⁠⁠⁠git push --follow-tags`
 9. push to pypi `﻿⁠⁠⁠⁠python setup.py sdist upload -r pypi﻿⁠⁠⁠⁠`
 
