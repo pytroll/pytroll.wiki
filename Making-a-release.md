@@ -2,16 +2,16 @@ prerequisites: `pip install bumpversion gitchangelog`
 
 NB! You do not need `mercurial`. `bumpversion` is supposed to function without it. If it still doesn't work it might be that your PATH variable is screwed up. Check that all elements of your PATH are readable!
 
-0. pull from repo
-1. checkout master
-2. create a branch from there: ﻿⁠⁠⁠⁠`git checkout -b release-vnew.version.number﻿⁠⁠⁠⁠`
-3. merge develop into it `git merge develop`
-4. run `release.sh` with either ﻿⁠⁠⁠⁠patch﻿⁠⁠⁠⁠, ﻿⁠⁠⁠⁠minor﻿⁠⁠⁠⁠ or ﻿⁠⁠⁠⁠major﻿⁠⁠⁠⁠ (see [semver.org](http://semver.org/) for the definition of those)
-5. run `gitk --all` to see that all went well (tag number should be the new version, changelog.rst should be up to date)
-6. merge back to master and develop `git merge release-vnew.version.number`
-7. remove release-vnew.version.number⁠⁠⁠⁠ branch `git branch -d release-vnew.version.number⁠⁠⁠⁠`
-8. push changes to github `﻿⁠⁠⁠⁠git push --follow-tags`
-9. push to pypi `﻿⁠⁠⁠⁠python setup.py sdist upload -r pypi﻿⁠⁠⁠⁠`
+#. pull from repo
+#. checkout master
+#. create a branch from there: ﻿⁠⁠⁠⁠`git checkout -b release-vnew.version.number﻿⁠⁠⁠⁠`
+#. merge develop into it `git merge develop`
+#. run `release.sh` with either ﻿⁠⁠⁠⁠patch﻿⁠⁠⁠⁠, ﻿⁠⁠⁠⁠minor﻿⁠⁠⁠⁠ or ﻿⁠⁠⁠⁠major﻿⁠⁠⁠⁠ (see [semver.org](http://semver.org/) for the definition of those)
+#. run `gitk --all` to see that all went well (tag number should be the new version, changelog.rst should be up to date)
+#. merge back to master and develop `git merge release-vnew.version.number`
+#. remove release-vnew.version.number⁠⁠⁠⁠ branch `git branch -d release-vnew.version.number⁠⁠⁠⁠`
+#. push changes to github `﻿⁠⁠⁠⁠git push --follow-tags`
+#. push to pypi `﻿⁠⁠⁠⁠python setup.py sdist upload -r pypi﻿⁠⁠⁠⁠`
 
 the `release.sh` script:
 
