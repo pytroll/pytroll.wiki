@@ -12,7 +12,11 @@ NB! You do not need `mercurial`. `bumpversion` is supposed to function without i
 8. merge back to master and develop `git merge new_release`
 9. remove new_release⁠⁠⁠⁠ branch `git branch -d new_release⁠⁠⁠⁠`
 10. push changes to github `﻿⁠⁠⁠⁠git push --follow-tags`
-11. push to pypi `﻿⁠⁠⁠⁠python setup.py sdist upload -r pypi﻿⁠⁠⁠⁠`
+11. push to pypi `﻿⁠⁠⁠⁠python setup.py sdist upload -r pypi﻿⁠⁠⁠⁠` ***
+11. To be able to push to pypi (after July 2017) make sure to have the latest versions of pip and setuptools and twine `pip install -U pip setuptools twine --user`
+12. Build distribution `python setup.py sdist`
+13. push to pypi `twine upload dist/`<dist-filename>
+
 
 the `release.sh` script:
 
