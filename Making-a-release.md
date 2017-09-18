@@ -14,7 +14,7 @@ NB! You do not need `mercurial`. `bumpversion` is supposed to function without i
 10. push changes to github `﻿⁠⁠⁠⁠git push --follow-tags`
 11. To be able to push to pypi (after July 2017) make sure to have the latest versions of pip and setuptools and twine `pip install -U pip setuptools twine --user`
 12. Build distribution `python setup.py sdist`
-13. push to pypi `twine upload dist/`_dist-filename_ (Be sure to remove any possible link to the old pypi in `~/.pypirc` - the line with `repository = `)
+13. push to pypi `twine upload dist/<dist-filename>`. Be sure to remove any possible link to the old pypi in [`~/.pypirc`](https://docs.python.org/3/distutils/packageindex.html#pypirc) by removing the line with `repository = `. Twine will choose the best repository URL for you. You may have to also remove the lines for your username and password.
 
 
 
