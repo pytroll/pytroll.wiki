@@ -1,3 +1,10 @@
+**WARNING: These instructions have been replaced by the `RELEASING.md` instructions in each repository. This page is only here for historical reference.**
+
+
+***
+
+
+
 prerequisites: `pip install bumpversion gitchangelog`
 
 NB! You do not need `mercurial`. `bumpversion` is supposed to function without it. If it still doesn't work it might be that your PATH variable is screwed up. Check that all elements of your PATH are readable!
