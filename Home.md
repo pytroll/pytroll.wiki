@@ -1,11 +1,4 @@
 Welcome to the pytroll wiki!
 
-# Ideas and ongoing projects for pytroll
+For the pytroll webpage, have a look [here](http://pytroll.github.io/)
 
-## Posttroll
-
-Posttroll is a library sending and receiving messages between processes, using zeromq. At the moment, the main usage is for subscribing and publishing messages. A nameserver is also implemented to be able to perform publisher search.
-
-## Metadata
-
-[metadata]
